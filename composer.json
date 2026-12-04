@@ -33,6 +33,7 @@
     }
   },
   "scripts": {
+    "lint": "find src tests -name '*.php' -print0 | xargs -0 -n1 php -l",
     "test": "php tests/protocol_regression.php",
     "test:broker": "bash tests/run-broker-integration.sh"
   }
